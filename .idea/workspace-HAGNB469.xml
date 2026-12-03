@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fa6821e8-2ad8-4ce2-8152-922eece34843" name="Changes" comment="übung 7 - Teil1">
+      <change afterPath="$PROJECT_DIR$/ue07/vue07/src/components/Anzeige.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ue07/vue07/src/components/DataBindings.vue" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ue07/vue07/src/components/Events.vue" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_Z:/andim/OneDrive - FH OOe/Dokumente/WebstormProjects/WFD-UE-2026-live-gr1" value="3K3HiKySNzEV6VIdpqRVxMAS0lj" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+        <option value="JavaScript File" />
+        <option value="HTML File" />
+        <option value="Vue Composition API Component" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;muelas&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/muelas/WFD-UE-2026-live-gr1.git",
+    "accountId": "7194aa10-66a3-4b41-9ad7-06e387599fd7"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000024210067" />
+      <entry key="MS500" value="1.036425619716451" />
+      <entry key="S2" value="2.2067840181156204" />
+      <entry key="S5" value="4.070818029372186" />
+      <entry key="S10" value="5.466162008247507" />
+      <entry key="S30" value="8.3779811489737" />
+      <entry key="S60" value="11.36082455158406" />
+      <entry key="M2" value="15.1432330260592" />
+      <entry key="M5" value="24.807320675286572" />
+      <entry key="M10" value="47.32737530139709" />
+      <entry key="M15" value="70.90463667949842" />
+      <entry key="M30" value="134.25598414832913" />
+      <entry key="H1" value="267.9332134923865" />
+      <entry key="H2" value="536.9008073967503" />
+      <entry key="H4" value="888.8964815314413" />
+      <entry key="D1" value="1481.5943485586602" />
+      <entry key="W1" value="1630.4114887198862" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="7.840323972071646E-182" />
+      <entry key="MS500" value="6.058569352244759E-37" />
+      <entry key="S2" value="1.1446265909941678E-9" />
+      <entry key="S5" value="3.8982430476002054E-4" />
+      <entry key="S10" value="0.030107452414650314" />
+      <entry key="S30" value="0.6964605727577498" />
+      <entry key="S60" value="1.7461501290126562" />
+      <entry key="M2" value="3.155270422626713" />
+      <entry key="M5" value="5.211456423720399" />
+      <entry key="M10" value="6.826600920969156" />
+      <entry key="M15" value="7.911684905799019" />
+      <entry key="M30" value="10.502639864927918" />
+      <entry key="H1" value="17.375988692916938" />
+      <entry key="H2" value="34.485549904535105" />
+      <entry key="H4" value="58.817240234755246" />
+      <entry key="D1" value="101.27415612839712" />
+      <entry key="W1" value="112.06792269422822" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.5645961242457458E-7" />
+      <entry key="MS500" value="0.0707426686044617" />
+      <entry key="S2" value="1.5508378627760904" />
+      <entry key="S5" value="3.6867628113112842" />
+      <entry key="S10" value="5.256352231271062" />
+      <entry key="S30" value="8.927540836752968" />
+      <entry key="S60" value="12.9934615633632" />
+      <entry key="M2" value="18.213801891075917" />
+      <entry key="M5" value="29.9552767108286" />
+      <entry key="M10" value="54.09738838954547" />
+      <entry key="M15" value="78.76392413130753" />
+      <entry key="M30" value="144.71567758688266" />
+      <entry key="H1" value="285.2726052676146" />
+      <entry key="H2" value="571.3527884563002" />
+      <entry key="H4" value="947.6866675660581" />
+      <entry key="D1" value="1582.8610650319376" />
+      <entry key="W1" value="1742.478242803786" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3K3HiKySNzEV6VIdpqRVxMAS0lj" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="ensembleEnabled" value="false" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Node.js.async.js.executor": "Run",
+    "Node.js.enum.js.executor": "Run",
+    "Node.js.funktionen.ts.executor": "Run",
+    "Node.js.main.js.executor": "Run",
+    "Node.js.main.ts (1).executor": "Run",
+    "Node.js.main.ts.executor": "Run",
+    "Node.js.overloading.ts.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "C:/Users/p27389/OneDriveFH/Dokumente/WebstormProjects/WFD-UE-2026-live-gr1/ue05",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "settings.typescriptcompiler",
+    "ts.external.directory.path": "C:\\Users\\p27389\\OneDriveFH\\Dokumente\\WebstormProjects\\WFD-UE-2026-live-gr1\\node_modules\\@typescript\\typescript-win32-x64\\lib",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "vue.recent.templates": [
+      "Vue Composition API Component"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\p27389\OneDriveFH\Dokumente\WebstormProjects\WFD-UE-2026-live-gr1\ue05" />
+      <recent name="C:\Users\p27389\OneDriveFH\Dokumente\WebstormProjects\WFD-UE-2026-live-gr1\ue01" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\p27389\OneDriveFH\Dokumente\WebstormProjects\WFD-UE-2026-live-gr1\ue02\src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Node.js.overloading.ts">
+    <configuration name="enum.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/ue04/enum.js" working-dir="$PROJECT_DIR$/ue04">
+      <method v="2" />
+    </configuration>
+    <configuration name="funktionen.ts" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/ue04/funktionen.ts" working-dir="$PROJECT_DIR$/ue04">
+      <method v="2" />
+    </configuration>
+    <configuration name="main.ts (1)" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/ue03/main.ts" working-dir="$PROJECT_DIR$/ue03">
+      <method v="2" />
+    </configuration>
+    <configuration name="main.ts" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/ue02/src/main.ts" working-dir="$PROJECT_DIR$/ue02">
+      <method v="2" />
+    </configuration>
+    <configuration name="overloading.ts" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/ue05/overloading.ts" working-dir="$PROJECT_DIR$/ue05">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Node.js.overloading.ts" />
+        <item itemvalue="Node.js.funktionen.ts" />
+        <item itemvalue="Node.js.enum.js" />
+        <item itemvalue="Node.js.main.ts (1)" />
+        <item itemvalue="Node.js.main.ts" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.11879.105" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fa6821e8-2ad8-4ce2-8152-922eece34843" name="Changes" comment="" />
+      <created>1790779457630</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1790779457630</updated>
+      <workItem from="1790779458643" duration="1271000" />
+      <workItem from="1790835331416" duration="681000" />
+      <workItem from="1790836023586" duration="3019000" />
+      <workItem from="1791281492868" duration="5967000" />
+      <workItem from="1791382587470" duration="26000" />
+      <workItem from="1791800275061" duration="4974000" />
+      <workItem from="1792062545535" duration="222000" />
+      <workItem from="1793276046630" duration="5282000" />
+      <workItem from="1793283885189" duration="1015000" />
+      <workItem from="1793354163776" duration="5086000" />
+      <workItem from="1793786609865" duration="4054000" />
+      <workItem from="1793801698409" duration="118000" />
+      <workItem from="1794814243193" duration="9633000" />
+      <workItem from="1794840584036" duration="1356000" />
+      <workItem from="1794909590952" duration="5847000" />
+      <workItem from="1794990762702" duration="4604000" />
+      <workItem from="1795185042543" duration="603000" />
+      <workItem from="1796040325419" duration="8453000" />
+    </task>
+    <task id="LOCAL-00001" summary="übung 1">
+      <option name="closed" value="true" />
+      <created>1791288133139</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1791288133139</updated>
+    </task>
+    <task id="LOCAL-00002" summary="übung 2">
+      <option name="closed" value="true" />
+      <created>1791806594041</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1791806594041</updated>
+    </task>
+    <task id="LOCAL-00003" summary="übung 3">
+      <option name="closed" value="true" />
+      <created>1793282038185</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1793282038185</updated>
+    </task>
+    <task id="LOCAL-00004" summary="übung 5">
+      <option name="closed" value="true" />
+      <created>1794825522623</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1794825522623</updated>
+    </task>
+    <task id="LOCAL-00005" summary="übung 6">
+      <option name="closed" value="true" />
+      <created>1794916465299</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1794916465299</updated>
+    </task>
+    <task id="LOCAL-00006" summary="übung 7 - Teil1">
+      <option name="closed" value="true" />
+      <created>1796044943793</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796044943793</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+    <option name="exactExcludedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/ue03/main.js" />
+        <option value="$PROJECT_DIR$/ue04/enum.js" />
+        <option value="$PROJECT_DIR$/ue04/funktionen.js" />
+        <option value="$PROJECT_DIR$/ue04/classes.js" />
+      </list>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="übung 1" />
+    <MESSAGE value="übung 2" />
+    <MESSAGE value="übung 3" />
+    <MESSAGE value="übung 5" />
+    <MESSAGE value="übung 6" />
+    <MESSAGE value="übung 7 - Teil1" />
+    <option name="LAST_COMMIT_MESSAGE" value="übung 7 - Teil1" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
